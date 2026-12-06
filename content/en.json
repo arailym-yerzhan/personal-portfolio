@@ -1,0 +1,267 @@
+{
+  "meta": {
+    "lang": "en",
+    "title": "Arailym Yerzhan — Information Systems student at KBTU",
+    "description": "Portfolio of Arailym Yerzhan, 3rd-year Information Systems student at Kazakh-British Technical University: projects, skills, education and volunteering."
+  },
+  "ui": {
+    "nav": {
+      "label": "Main",
+      "path": "Path",
+      "skills": "Skills",
+      "projects": "Projects",
+      "contact": "Contact",
+      "menuOpen": "Open menu",
+      "menuClose": "Close menu",
+      "language": "Language",
+      "comingSoon": "coming soon"
+    },
+    "hero": {
+      "eyebrow": "Information Systems · KBTU · 2024–⁠2028",
+      "intro": "I’m an Information Systems student at KBTU interested in technology, design, and data. I enjoy turning ideas into practical digital solutions and combining analytical thinking with creativity.",
+      "ctaWork": "Selected work",
+      "ctaContact": "Get in touch",
+      "pathLink": "The path",
+      "pathLinkLabel": "The path: BIL (KTL), KBTU, Samgau Bilim Foundation"
+    },
+    "path": {
+      "title": "The",
+      "titleAccent": "path",
+      "lead": "School, university and community — three chapters, each told in its own colours and lines."
+    },
+    "skills": {
+      "title": "Tools &",
+      "titleAccent": "languages",
+      "lead": "From backend logic to dashboards — the stack used across coursework and projects.",
+      "languagesLabel": "Languages"
+    },
+    "projects": {
+      "title": "Selected",
+      "titleAccent": "work",
+      "filterLabel": "Filter projects",
+      "filterAll": "All",
+      "filterWeb": "Web development",
+      "filterData": "Data analytics",
+      "status": "Showing {count} of {total} projects",
+      "linkSuffix": "(opens in a new tab)",
+      "techLabel": "technologies"
+    },
+    "beyond": {
+      "interestsLabel": "Beyond study",
+      "nextLabel": "Next steps",
+      "sectionLabel": "Beyond study and next steps"
+    },
+    "contact": {
+      "eyebrow": "Contact",
+      "title": "Open to internships",
+      "titleAccent": "and team projects.",
+      "github": "GitHub"
+    },
+    "footer": {
+      "copyright": "© 2026 Arailym Yerzhan",
+      "emblems": "Emblems belong to KBTU, BIL and Samgau Bilim Foundation",
+      "backToTop": "Back to top"
+    },
+    "placeholder": "to be added",
+    "a11y": {
+      "skip": "Skip to content",
+      "home": "Arailym Yerzhan — top of page"
+    }
+  },
+  "path": [
+    {
+      "id": "education",
+      "theme": "bil",
+      "label": "School",
+      "years": "2019–2024",
+      "title": "Specialized school BIL (KTL)",
+      "emblem": {
+        "src": "assets/img/emblem-bil.webp",
+        "alt": "BIL emblem"
+      },
+      "text": null,
+      "highlights": [
+        {
+          "year": "2023",
+          "result": "3rd place",
+          "event": "Regional Physics Olympiad"
+        },
+        {
+          "year": "2020",
+          "result": "Silver medal",
+          "event": "KBO"
+        }
+      ],
+      "highlightsId": "achievements"
+    },
+    {
+      "id": "university",
+      "theme": "kbtu",
+      "label": "University",
+      "years": "2024–2028",
+      "title": "Kazakh-British Technical University",
+      "emblem": {
+        "src": "assets/img/emblem-kbtu.webp",
+        "alt": "KBTU emblem"
+      },
+      "text": "Bachelor’s in Information Systems, 3rd year. Team projects in web development, systems analysis and data.",
+      "highlights": []
+    },
+    {
+      "id": "experience",
+      "theme": "samgau",
+      "label": "Community",
+      "years": "2026",
+      "title": "Samgau Bilim Foundation",
+      "emblem": {
+        "src": "assets/img/emblem-samgau.webp",
+        "alt": "Samgau Bilim Foundation emblem"
+      },
+      "text": "Volunteer mentor for teenagers from orphanages.",
+      "highlights": []
+    }
+  ],
+  "skills": {
+    "groups": [
+      {
+        "label": "Programming",
+        "items": [
+          "Python",
+          "Java",
+          "JavaScript"
+        ]
+      },
+      {
+        "label": "Web",
+        "items": [
+          "HTML & CSS",
+          "Angular",
+          "Django"
+        ]
+      },
+      {
+        "label": "Data",
+        "items": [
+          "SQL",
+          "Power BI"
+        ]
+      }
+    ],
+    "languages": [
+      {
+        "name": "Kazakh",
+        "level": "C1"
+      },
+      {
+        "name": "English",
+        "level": "B2"
+      },
+      {
+        "name": "Russian",
+        "level": "B2"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "jetfood",
+      "number": "01",
+      "category": "web",
+      "layout": "tall",
+      "title": "JetFood — Food Delivery System",
+      "meta": "System Analyst · Frontend Developer · Team of 6",
+      "description": "Role-based delivery platform for customers, restaurant managers, couriers and admins: menus, orders and payments, JetPoints cashback, an A-to-B delivery map and an EN / RU / KZ interface.",
+      "tech": [
+        "Angular",
+        "TypeScript",
+        "Django REST Framework",
+        "Leaflet",
+        "SQLite"
+      ],
+      "link": {
+        "label": "View on GitHub",
+        "url": "https://github.com/aiym650/JetFood"
+      },
+      "image": {
+        "src": "assets/img/project-jetfood.webp",
+        "alt": "JetFood home screen with the hero banner and the JetPoints rewards panel",
+        "width": 1362,
+        "height": 1290
+      }
+    },
+    {
+      "id": "expense-tracker",
+      "number": "02",
+      "category": "web",
+      "layout": "wide",
+      "title": "Expense Tracking App",
+      "meta": "UX/UI Developer · Team of 3",
+      "description": "Personal finance web app for students: expense tracking by category, monthly budgets with limit warnings, and a dashboard with category and monthly spending charts.",
+      "tech": [
+        "Angular",
+        "TypeScript",
+        "Django",
+        "Python"
+      ],
+      "link": {
+        "label": "View on GitHub",
+        "url": "https://github.com/ka1akat/Web_Project"
+      },
+      "image": {
+        "src": "assets/img/project-expense-tracker.webp",
+        "alt": "Expense tracker dashboard with total spent, budget warning, spending by category and monthly spending charts",
+        "width": 1400,
+        "height": 990
+      }
+    },
+    {
+      "id": "coffee-analytics",
+      "number": "03",
+      "category": "data",
+      "layout": "feature",
+      "title": "Launching an online coffee roastery in Almaty",
+      "subtitle": "Market price analysis and break-even point",
+      "meta": "Data analytics · Power BI",
+      "description": "Should a new online roastery enter the Almaty coffee market, and at what price? I collected 24 prices from four sellers, built a Power BI dashboard with six KPIs and three charts, and ran a break-even analysis. No local competitor prices fall between 18,500 and 22,200 KZT/kg, so I recommend 4,800 KZT per 250 g, which needs 188 packs a month to break even.",
+      "tech": [
+        "Power BI",
+        "Market research",
+        "Pricing"
+      ],
+      "link": null,
+      "image": {
+        "src": "assets/img/project-coffee-analytics.webp",
+        "alt": "Power BI dashboard of median coffee prices in Almaty by seller type, competitor and category",
+        "width": 1400,
+        "height": 804
+      }
+    }
+  ],
+  "beyond": {
+    "interests": [
+      "Swimming"
+    ],
+    "nextSteps": [
+      {
+        "text": "Develop technical and analytical skills"
+      },
+      {
+        "text": "Complete Data Analytics training",
+        "detail": "at Outpeer",
+        "detailLabel": "programme name"
+      },
+      {
+        "text": "Build practical projects"
+      },
+      {
+        "text": "Pursue opportunities in IT and Data Analytics"
+      }
+    ]
+  },
+  "contact": {
+    "emailUser": "ar_yerzhan",
+    "emailDomain": "kbtu.kz",
+    "github": "https://github.com/arailym-yerzhan",
+    "githubHandle": "arailym-yerzhan"
+  }
+}

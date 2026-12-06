@@ -1,0 +1,20 @@
+%% Sitemap — Portfolio Website (Task 03)
+%% Single-page site: sections are anchors on index.html; the project detail view is optional (Task 01, §3).
+flowchart TD
+    HOME["index.html<br/>(single page)"]
+
+    HOME --> HEADER["Header<br/>Navigation (FR-02) + Language switcher"]
+    HOME --> S1["#about<br/>Hero / About (FR-01)"]
+    HOME --> S2["#education<br/>Education + Completed courses (FR-03, FR-04)"]
+    HOME --> S3["#skills<br/>Technical skills + Languages (FR-05)"]
+    HOME --> S4["#projects<br/>Project cards + Category filter (FR-06, FR-07)"]
+    HOME --> S5["#achievements<br/>Physics Olympiad placements (FR-08)"]
+    HOME --> S6["#experience<br/>Volunteering: Samgau Bilim Foundation (FR-09)"]
+    HOME --> S7["#interests<br/>Interests + Future plans (FR-10)"]
+    HOME --> S8["#contact<br/>Email, GitHub, LinkedIn, CV (FR-11, FR-12)"]
+    HOME --> FOOTER["Footer<br/>Back to top (FR-13), license notes"]
+
+    S4 -.->|optional| DETAIL["project.html?id=…<br/>Project detail view"]
+    S4 -.->|external, new tab| REPO["Repository / demo<br/>[links: owner to supply]"]
+    S8 -.->|mailto| MAIL["Mail client"]
+    S8 -.->|download| CV["cv.pdf<br/>[owner to supply]"]

@@ -1,0 +1,54 @@
+@startuml component
+' Component diagram — Portfolio Website (Task 03)
+skinparam componentStyle rectangle
+
+node "Visitor's browser" {
+  package "index.html (semantic sections)" as Page
+
+  package "UI components (assets/js/components/)" {
+    component "NavBar\n[FR-02]" as NavBar
+    component "LanguageSwitcher" as LangSw
+    component "SectionHeader\n(reused in every section)" as SecHead
+    component "Card\n(reused: project, achievement, volunteering)" as Card
+    component "TagList\n(reused: skills, project tech tags)" as TagList
+    component "ProjectFilter\n[FR-07]" as Filter
+    component "ContactLinks\n[FR-11, FR-12]" as Contact
+    component "Placeholder\n(marks missing owner data)" as Placeholder
+    component "BackToTop\n[FR-13]" as BackTop
+  }
+
+  package "Core (assets/js/)" {
+    component "main.js\n(bootstraps page)" as Main
+    component "i18n.js\n(loads language, sets <html lang>)" as I18n
+    component "renderer.js\n(builds sections from content)" as Renderer
+  }
+
+  component "styles.css\n(CSS variables, mobile-first)" as CSS
+}
+
+node "Static host (GitHub Pages / Netlify), HTTPS" {
+  artifact "content/en.json" as EN
+  artifact "content/kk.json\n(planned)" as KK
+  artifact "content/ru.json\n(planned)" as RU
+  artifact "assets/img/*\n(own or licensed)" as IMG
+  artifact "assets/cv/cv.pdf\n[owner to supply]" as CVF
+}
+
+Main --> I18n
+Main --> Renderer
+I18n --> EN : fetch
+I18n ..> KK : fetch (when enabled)
+I18n ..> RU : fetch (when enabled)
+LangSw --> I18n : setLanguage(code)
+Renderer --> SecHead
+Renderer --> Card
+Renderer --> TagList
+Renderer --> Contact
+Renderer --> Placeholder
+Filter --> Card : show / hide
+Renderer --> Page
+NavBar --> Page : anchor links
+Page --> CSS
+Card --> IMG
+Contact --> CVF
+@enduml

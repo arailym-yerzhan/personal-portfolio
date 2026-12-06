@@ -1,0 +1,59 @@
+@startuml use-case
+' Use Case diagram — Portfolio Website (Task 03)
+' IDs in brackets trace to Task 01 user stories.
+left to right direction
+skinparam actorStyle awesome
+
+actor Visitor
+actor Recruiter
+actor "Internship\nCoordinator" as Coord
+actor "University\nTeacher" as Teacher
+actor "Classmate /\nTeammate" as Mate
+actor "Owner\n(Arailym Yerzhan)" as Owner
+
+Recruiter --|> Visitor
+Coord --|> Visitor
+Teacher --|> Visitor
+Mate --|> Visitor
+
+rectangle "Portfolio Website (static)" {
+  usecase "View profile summary\n[US-01]" as UC1
+  usecase "Navigate between sections\n[US-02]" as UC2
+  usecase "View education\n[US-03]" as UC3
+  usecase "View completed courses\n[US-11]" as UC11
+  usecase "View skills and languages\n[US-04]" as UC4
+  usecase "Browse projects\n[US-05]" as UC5
+  usecase "Filter projects by category\n[US-12]" as UC12
+  usecase "Open repository / demo link" as UCL
+  usecase "View achievements and volunteering\n[US-06]" as UC6
+  usecase "View interests and future plans\n[US-08]" as UC8
+  usecase "Contact the owner\n[US-07]" as UC7
+  usecase "Download CV\n[US-13]" as UC13
+  usecase "Switch language (EN / KZ / RU)" as UCLang
+  usecase "Update site content\n[US-10]" as UC10
+}
+
+Visitor --> UC1
+Visitor --> UC2
+Visitor --> UC3
+Visitor --> UC4
+Visitor --> UC5
+Visitor --> UC6
+Visitor --> UC8
+Visitor --> UC7
+Visitor --> UCLang
+
+Coord --> UC11
+Teacher --> UC11
+Recruiter --> UC13
+
+UC12 .> UC5 : <<extend>>
+UCL .> UC5 : <<extend>>
+
+Owner --> UC10
+
+note right of UCLang
+  KZ / RU enabled after translations
+  are approved (Task 01 E-04, Task 02 CI status)
+end note
+@enduml
